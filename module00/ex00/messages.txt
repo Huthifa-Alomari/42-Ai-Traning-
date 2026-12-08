@@ -1,0 +1,76 @@
+MESSAGE 1
+- Tool used: GPT , free plan
+- Original prompt: write me an email for my boss
+- Result: 
+	"Of course. What do you want to tell your boss in the email?"
+
+- Improved prompt:
+	"I am a Project manager at Lumio, a 40-person company that makes lamps and
+	light fittings, ask Marek, my manager, how Lumio's move to Magrathea will work (exact 	      date and time, what everyone has to prepare, what is covered…);"
+
+- Result:
+	"Hi Marek,
+
+	I’m writing to ask for some clarification about Lumio’s upcoming move to Magrathea.
+
+	Could you please let me know the exact date and time of the move, and what everyone needs to do to prepare?
+
+	It would also be helpful to know what the move will cover, what arrangements will be provided, and whether there is anything specific that employees need to bring, pack, or organise in advance.
+
+	I’d like to make sure everything is properly planned and that all 40 employees are informed and prepared ahead of time.
+
+	Thanks for your help. I look forward to hearing from you.
+
+	Best regards,
+
+	Project Manager  
+	Lumio"
+
+- What made the difference: When i give the AI informations , it give me a full and useful answer .
+
+
+MESSAGE 2
+- Tool used: GPT , free plan
+- Original prompt:
+	"dinner idea"
+- Result:
+	"Chicken breast
+	Pasta
+	Garlic
+	Cooking cream
+	Parmesan cheese
+	Black pepper, salt, and paprika"
+
+- Improved prompt:
+	"a meal for your household of 4, including 2 children, quick to make between two moving
+boxes"
+
+- Result:
+	"Chicken fajita wraps for 4, with Ingredients , Quick preparation ,how to make it easy for kids"
+- What made the difference: He suggested a better recipe to me, one that is well-suited for the number of people.
+
+
+MESSAGE 3
+- Tool used: GPT, free plan
+- Original prompt: "explain pensions"
+- Result:
+	"A pension is money that a person receives regularly after they stop working, usually when they reach retirement age."
+
+- Improved prompt:
+	""
+
+- Result:
+	"Well, you know how Mummy and Daddy go to work to earn money? Grandma used to do that too when she was younger!
+
+But people don't have to work forever. When someone gets older and has worked for many years, they can decide it's time to stop working. We call this retirement.
+
+But here's a good question: If Grandma doesn't work, where does her money come from?
+
+That's where a pension comes in!
+
+Imagine Grandma spent many years working. While she was working, a little bit of money was saved every month for when she got older.
+
+Think of it like a piggy bank!"
+
+- What made the difference: " Nice explination for low level of understanding"
+
