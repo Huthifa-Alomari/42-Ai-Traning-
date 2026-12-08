@@ -5,72 +5,95 @@ MESSAGE 1
 	"Of course. What do you want to tell your boss in the email?"
 
 - Improved prompt:
-	"I am a Project manager at Lumio, a 40-person company that makes lamps and
-	light fittings, ask Marek, my manager, how Lumio's move to Magrathea will work (exact 	      date and time, what everyone has to prepare, what is covered…);"
+	"I am a project manager at Lumio, a 40-person company that makes lamps. Our headquarters is moving to the planet Magrathea, and I am moving there in 5 weeks.
+Write an email to my manager, Marek, to ask how the move will work: the exact date and time, what everyone must prepare, and what the company covers.
+Use a polite and friendly tone, and maximum 120 words.
+Format: a subject line, a short introduction, my questions as a numbered list, and a closing."
 
 - Result:
 	"Hi Marek,
 
-	I’m writing to ask for some clarification about Lumio’s upcoming move to Magrathea.
+I hope you're doing well. Since the move to Magrathea is coming up in five weeks, I'd like to understand how everything will be organized.
 
-	Could you please let me know the exact date and time of the move, and what everyone needs to do to prepare?
+Could you please clarify a few things?
 
-	It would also be helpful to know what the move will cover, what arrangements will be provided, and whether there is anything specific that employees need to bring, pack, or organise in advance.
+1. What is the exact date and time of the move?
+2. What preparations are required from each employee?
+3. What expenses will the company cover, such as transportation, accommodation, and relocation costs?
 
-	I’d like to make sure everything is properly planned and that all 40 employees are informed and prepared ahead of time.
+Thank you for your help. I appreciate your guidance and look forward to the move!
 
-	Thanks for your help. I look forward to hearing from you.
-
-	Best regards,
-
-	Project Manager  
-	Lumio"
+Best regards,
+[Your Name]"
 
 - What made the difference: When i give the AI informations , it give me a full and useful answer .
 
+
+===================================================================
 
 MESSAGE 2
 - Tool used: GPT , free plan
 - Original prompt:
 	"dinner idea"
 - Result:
-	"Chicken breast
-	Pasta
-	Garlic
-	Cooking cream
-	Parmesan cheese
-	Black pepper, salt, and paprika"
+	"Here are some easy and delicious dinner ideas! "
 
 - Improved prompt:
-	"a meal for your household of 4, including 2 children, quick to make between two moving
-boxes"
+	"I live with my partner and our 2 children, aged 9 and 6. We are packing to move house, so we have little time and few kitchen tools.
+Suggest one dinner for 4 people that the children will like.
+It must take 30 minutes maximum, use only one pan, not be spicy, and cost 10 JOD or less.
+Format: the dish name, an ingredient list with quantities, and maximum 6 short steps."
 
 - Result:
-	"Chicken fajita wraps for 4, with Ingredients , Quick preparation ,how to make it easy for kids"
+	"One-Pan Cheesy Chicken & Vegetable Rice .
+	A simple, creamy and cheesy dinner with mild flavours that children aged 6 and 9 will enjoy.
+
+Ingredients (4 people)
+Ingredient	Quantity
+Chicken breast	300 g
+Rice	1½ cups
+Frozen peas and carrots	1 cup
+Onion (optional)	1 small
+Chicken stock cube	1
+Water	3 cups
+Grated cheese	½ cup
+Cooking oil	1 tbsp
+Salt	A little
+
+Estimated total: 6–9 JOD
+
+Approximate cost, assuming basic pantry ingredients and local supermarket prices.
+
+Preparation (25–30 minutes)
+1. Cut the chicken into small bite-sized pieces.
+2. Heat the oil in a large pan and cook the chicken for 5–6 minutes.
+3. Add the onion and vegetables. Stir for 2 minutes.
+4. Add the rice, water, stock cube and a little salt.
+5. Cover and simmer for 15–18 minutes, until the rice is cooked and the chicken reaches 74°C internally. Add a splash of water if needed.
+6. Turn off the heat, stir in the cheese and let it melt. Serve!"
+
 - What made the difference: He suggested a better recipe to me, one that is well-suited for the number of people.
 
+
+===================================================================
 
 MESSAGE 3
 - Tool used: GPT, free plan
 - Original prompt: "explain pensions"
 - Result:
-	"A pension is money that a person receives regularly after they stop working, usually when they reach retirement age."
+	"A pension is money that a person receives after retiring from work, usually when they become older and stop working."
 
 - Improved prompt:
-	""
+	"I am a parent. My 9-year-old child is asking why their grandmother doesn't work any more but still has money.
+Explain what a pension is, so that I can read it to my child.
+Use simple words, one example from a child's life, no difficult financial words, and maximum 100 words.
+Format: 2 short paragraphs, then one easy question to check that my child understands."
+
 
 - Result:
-	"Well, you know how Mummy and Daddy go to work to earn money? Grandma used to do that too when she was younger!
+	"A pension is money that people get when they are older and stop working. When Grandma was younger, she worked and earned money. She saved some of it for the future. Now she is retired, she gets money regularly to help pay for the things she needs.
 
-But people don't have to work forever. When someone gets older and has worked for many years, they can decide it's time to stop working. We call this retirement.
-
-But here's a good question: If Grandma doesn't work, where does her money come from?
-
-That's where a pension comes in!
-
-Imagine Grandma spent many years working. While she was working, a little bit of money was saved every month for when she got older.
-
-Think of it like a piggy bank!"
+Think of it like your piggy bank! If you save some of your pocket money every week, you can use it later to buy something you want. Grandma did something similar, but for when she got older."
 
 - What made the difference: " Nice explination for low level of understanding"
 
