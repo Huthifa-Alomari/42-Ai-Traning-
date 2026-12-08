@@ -1,0 +1,24 @@
+1. NOTICE PERIOD IN THE LEASE
+The lease requires three (3) months' notice (Article 6.1).
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s): The notice can be reduced to one month for two reasons:
+  1) The flat is in Light City, which is on the list of high-demand rental areas.
+  2) My employer, Lumio, is relocating me to Magrathea.
+- Article(s) of the Housing Code: Article L-213, 1° (and the appendix) and 2°: "The notice period is reduced to one month in the following cases".
+
+3. EARLIEST DEPARTURE
+- Letter sent: today (8 December 7419)
+- Estimated receipt by the landlord: in 2 days (10 December 7419)
+- Earliest possible departure: in 1 month and 2 days (10 January 7420)
+- Compatible with the move in 5 weeks: yes
+- Explanation: The notice period starts on the day the landlord receives the letter, not the day I send it (Article L-214). One month after 10 December 7419 is 10 January 7420. I move on 12 January 7420, so I can leave on time. With three months' notice, this would not be possible.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 (Method of payment) | The tenant must pay the rent only by direct debit | Article L-220 a) |
+| Article 4.2 (Late payment) | The tenant pays a penalty of 10% of the rent per week of delay | Article L-220 b) |
+| Article 7.3 (Insurance) | The tenant must insure the home only with Vogon Insurance | Article L-220 d) |
+| Article 7.5 (Pets) | The tenant may not keep any pet | Article L-220 c) |

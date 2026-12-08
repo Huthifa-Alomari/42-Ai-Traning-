@@ -1,72 +1,78 @@
 FOOD SPOTTED IN THE FRIDGE
-- Skyr yoghurt
-- Milk
-- Almond milk
-- Eggs
-- Cream cheese (St Môret)
-- Cheese
-- Ham / deli meat
-- Lettuce and salad greens
-- Grated carrots
-- Fresh carrots
-- Red and green peppers
-- Cherry tomatoes
-- Strawberries
-- Grapes
-- Pineapple chunks
-- Apples
-- Citrus fruits
-- Olives
-- Pickles
-- Mayonnaise
-- Ketchup
-- Mustard
-- Tomato sauce
-- Orange juice
+- Skyr yogurt tub
+- Strawberries in a container
+- Jar with yellow paste/spread (not sure)
+- Jar with light cream/butter-like spread (not sure)
+- Leafy greens in a clear container (lettuce or spinach) (not sure)
+- St Moret cheese tub
+- Jar with diced/chopped items (not sure)
+- Packaged sliced meat/deli roll (not sure)
+- Packaged sandwich/bread wraps (not sure)
+- Container with cherry tomatoes
+- Container with shredded orange carrots
+- Container with mixed salad greens and cherry tomatoes
+- Bottles on a rack (wine or olive oil/vinegar bottles) (not sure)
+- Container with small dark berries/grapes (not sure)
+- Container with diced yellow fruit (pineapple or mango) (not sure)
+- Activia yogurt cup
+- Small tubs of dip/yogurt/spread (not sure)
+- Container with pasta salad or grain/vegetable salad (not sure)
+- Container with dip/hummus/salad (not sure)
+- Carrots in crisper drawer
+- Red bell pepper in crisper drawer
+- Green bell peppers/cucumbers in crisper drawer (not sure)
+- Oranges and apples/pears in crisper drawer (not sure)
+- Eggs on the top door rack
+- Jars of jam/preserves/spreads on the top door rack (not sure)
+- Jar with pickled vegetables/relishes (not sure)
+- Squeeze bottle of salad dressing (not sure)
+- Yellow mustard squeeze bottle
+- Heinz tomato ketchup bottle
+- Jar of mayonnaise (not sure)
+- Dark sauce bottle (not sure)
+- Lactel milk carton
+- Pressade orange juice carton
+- Orange juice bottle (not sure)
+- Coca-Cola bottle
+- Evian bottled water
+- San Pellegrino sparkling water bottle
+- White milk/drink bottle (not sure)
+- Alpro Amande almond milk carton (excluded for nut allergy safety)
 
 DINNERS FOR THE NEXT 5 DAYS
-
 | Day | Dish | People | Fridge items used | Preparation time |
 |-------|------|--------|-------------------|------------------|
-| Day 1 | Creamy ham, cheese and tomato pasta | 4 | Ham, St Môret, cherry tomatoes, milk, salad greens | 25 min |
-| Day 2 | Vegetable and cheese omelette with roasted potatoes and salad | 4 | Eggs, cheese, carrots, peppers, lettuce, cherry tomatoes | 30 min |
-| Day 3 | Nut-free chicken and vegetable rice bowls | 5 | Carrots, peppers, cherry tomatoes, salad greens, yoghurt | 35 min |
-| Day 4 | Tomato and bean pasta with grated carrots | 4 | Grated carrots, cherry tomatoes, salad greens, cheese | 25 min |
-| Day 5 | Homemade ham and cheese pita pizzas with fresh salad | 4 | Ham, cheese, cherry tomatoes, lettuce, carrots | 20 min |
+| Day 1 | Creamy Tomato & Chicken Pasta with Carrot Salad | 4 | Cherry tomatoes, shredded carrots, leafy greens, eggs | 25 minutes |
+| Day 2 | Chicken & Vegetable Rice Skillet (Mild) | 4 | Carrots, red bell pepper, green bell pepper/cucumber (not sure), cherry tomatoes, eggs | 25 minutes |
+| Day 3 | Mild Chicken Pasta Bake with Garlic-Herb Yogurt Sauce | 5 | Skyr yogurt, cherry tomatoes, shredded carrots, leafy greens, eggs | 30 minutes |
+| Day 4 | Crispy Chicken Strips over Rice with Tomato & Carrot Salad | 4 | Carrots, red bell pepper, cherry tomatoes, leafy greens, mayonnaise (not sure), ketchup | 25 minutes |
+| Day 5 | Cheesy Chicken & Veggie Pasta Skillet | 4 | St Moret cheese, cherry tomatoes, shredded carrots, leafy greens | 20 minutes |
 
 SHOPPING LIST
+Aisle: Poultry & Meat
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Fresh boneless chicken breasts (1.5 kg total for 5 days) | 6.80 |
+| Fresh chicken drumsticks or thighs (1 kg) | 4.35 |
 
-Aisle: Meat and poultry
-| Item | Estimated price (JD) |
-|------|----------------------|
-| Chicken breast (1.2 kg) | 5.00 |
+Aisle: Grains, Pasta & Pantry
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Pasta (penne or fusilli, 2 x 500 g packs, nut-free) | 1.60 |
+| Basmati or medium-grain rice (2 kg bag, nut-free) | 2.70 |
+| Tomato passata / crushed tomatoes (2 cartons/jars) | 1.80 |
+| Sunflower or olive oil (1 L bottle) | 2.80 |
+| Garlic, dried oregano, mild paprika, salt, and black pepper | 1.50 |
 
-Aisle: Pasta, rice and grains
-| Item | Estimated price (JD) |
-|------|----------------------|
-| Pasta (2 x 500 g) | 2.50 |
-| Rice (1 kg) | 1.10 |
+Aisle: Dairy & Cheese
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Grated mozzarella or mild cheddar cheese (400 g) | 3.60 |
 
-Aisle: Vegetables
-| Item | Estimated price (JD) |
-|------|----------------------|
-| Potatoes (1.5 kg) | 1.00 |
-| Onions (1 kg) | 0.55 |
-| Garlic (1 bulb) | 0.25 |
-| Cucumbers (1 kg) | 0.30 |
-| Tomatoes (1 kg) | 0.50 |
-| Lemons (2 pieces) | 0.35 |
+Aisle: Produce
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Yellow onions (1 kg) | 0.60 |
+| Lemon (500 g) | 0.50 |
 
-Aisle: Canned food
-| Item | Estimated price (JD) |
-|------|----------------------|
-| Canned beans (2 cans) | 1.50 |
-| Tomato paste (1 small tin) | 0.45 |
-| Sweet corn (1 can) | 1.45 |
-
-Aisle: Bakery
-| Item | Estimated price (JD) |
-|------|----------------------|
-| Pita bread (2 packs) | 1.20 |
-
-Total: 16.15 JD
+Total: 26.75 JOD
